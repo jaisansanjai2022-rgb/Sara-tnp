@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - TNP Saranathan</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>TNP Admin Dashboard</h1>
+            </div>
+            <nav>
+                <a href="index.html">View Public Site</a>
+                <button onclick="logout()">Logout</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="admin-panel">
+            <h2>Add New Notification</h2>
+            <form id="notificationForm">
+                <label>Title:</label>
+                <input type="text" id="title" required>
+
+                <label>Description:</label>
+                <textarea id="description" required></textarea>
+
+                <label>Image URL (optional):</label>
+                <input type="url" id="imageUrl" placeholder="https://example.com/image.jpg">
+
+                <label>Link URL (optional):</label>
+                <input type="url" id="linkUrl" placeholder="https://example.com">
+
+                <button type="submit">Post Notification</button>
+            </form>
+
+            <h2>Existing Notifications</h2>
+            <div id="adminNotifications" class="notifications-grid"></div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
